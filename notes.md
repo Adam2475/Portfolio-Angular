@@ -1,4 +1,3 @@
-
 ////////////////////////////
 // creating the app
 ////////////////////////////
@@ -116,3 +115,47 @@ or if dont work:
 
 SPLIT=$(git subtree split --prefix=dist/portfolio/browser HEAD)
 git push --force-with-lease origin "$SPLIT":deploy2
+
+-----------------------------------------------------
+
+on VPS:
+
+npm run build
+
+sudo apt install -y nginx
+
+Copy your built files into /var/www/html (replace dist/your-app/browser with the actual path from Step 1):
+bash
+sudo rm -rf /var/www/html/*
+sudo cp -r dist/your-app/browser/* /var/www/html/
+
+Angular handles routing in the browser. Without a fallback rule in Nginx, refreshing any sub-page (like /dashboard) will show a 404 Not Found error.
+Open the default Nginx config:
+bash
+sudo nano /etc/nginx/sites-available/default
+
+ind the location / { block and make sure the try_files line matches this:
+nginx
+location / {
+    try_files $uri $uri/ /index.html;
+}
+Usa il codice con cautela.
+Save and exit (Ctrl + O, Enter, Ctrl + X), then reload Nginx:
+bash
+sudo systemctl reload nginx
+Usa il codice con cautela.
+
+4. Open your firewall (if enabled) and test
+
+If ufw firewall is active on your server, allow HTTP traffic:
+bash
+sudo ufw allow 'Nginx Full'
+
+///////////////////////
+// Development
+///////////////////////
+
+// after cloning the repo
+
+- npm install
+- ng serve
