@@ -19,10 +19,11 @@ import { ProjectCard } from '../../components/project-card/project-card';
 import { NgFor } from '@angular/common';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import { faAddressBook } from '@fortawesome/free-solid-svg-icons';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-homepage',
-  imports: [FontAwesomeModule, TooltipModule, ProjectCard, NgFor],
+  imports: [FontAwesomeModule, TooltipModule, ProjectCard, NgFor, RouterLink],
   templateUrl: './homepage.html',
   styleUrls: ['./homepage.css'],
 })
