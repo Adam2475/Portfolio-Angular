@@ -22,4 +22,16 @@ describe('Homepage', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render DevOps and tools icons', () => {
+    const icons = fixture.nativeElement.querySelectorAll(
+      '[aria-label="DevOps and tools"] [data-tooltip]'
+    );
+
+    expect(Array.from(icons, (icon: Element) => icon.getAttribute('data-tooltip'))).toEqual([
+      'Git',
+      'Linux',
+      'Docker'
+    ]);
+  });
 });
