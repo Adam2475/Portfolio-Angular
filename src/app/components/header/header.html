@@ -8,7 +8,7 @@
       (click)="isCollapsed = !isCollapsed"
       aria-controls="navbarSupportedContent"
       [attr.aria-expanded]="!isCollapsed"
-      aria-label="Toggle navigation">
+      [attr.aria-label]="'HEADER.TOGGLE_NAVIGATION' | translate">
       <span class="navbar-toggler-icon"></span>
     </button>
 
@@ -18,15 +18,29 @@
       [collapse]="isCollapsed">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item">
-          <a class="nav-link" routerLink="">Home</a>
+          <a class="nav-link" routerLink="">{{ 'HEADER.HOME' | translate }}</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" routerLink="/about">About</a>
+          <a class="nav-link" routerLink="/about">{{ 'HEADER.ABOUT' | translate }}</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" routerLink="/contacts">Contacts</a>
+          <a class="nav-link" routerLink="/contacts">{{ 'HEADER.CONTACTS' | translate }}</a>
         </li>
       </ul>
+      <!-- Language selector, centered in the header on desktop. -->
+      <div class="language-selector">
+        <label class="visually-hidden" for="language-select">
+          {{ 'HEADER.SELECT_LANGUAGE' | translate }}
+        </label>
+        <select
+          class="form-select form-select-sm"
+          id="language-select"
+          [value]="translate.currentLang()"
+          (change)="changeLanguage($event)">
+          <option value="en">🇬🇧 English</option>
+          <option value="it">🇮🇹 Italiano</option>
+        </select>
+      </div>
     </div>
   </div>
 </nav>

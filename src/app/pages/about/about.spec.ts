@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { TranslateService, provideTranslateService } from '@ngx-translate/core';
+import { firstValueFrom } from 'rxjs';
 
 import { About } from './about';
 
@@ -10,9 +12,18 @@ describe('About', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [About],
-      providers: [provideRouter([])]
+      providers: [provideRouter([]), provideTranslateService()]
     })
     .compileComponents();
+
+    const translate = TestBed.inject(TranslateService);
+    await firstValueFrom(translate.use('en'));
+    translate.setTranslation('en', {
+      ABOUT: {
+        TITLE: "Hello, I'm Adam.",
+        TECHNOLOGIES: 'Technologies I work with'
+      }
+    }, true);
 
     fixture = TestBed.createComponent(About);
     component = fixture.componentInstance;

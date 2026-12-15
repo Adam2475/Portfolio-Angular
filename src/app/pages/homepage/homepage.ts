@@ -21,10 +21,11 @@ import { NgFor } from '@angular/common';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import { faAddressBook } from '@fortawesome/free-solid-svg-icons';
 import { RouterLink } from '@angular/router';
+import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-homepage',
-  imports: [FontAwesomeModule, TooltipModule, ProjectCard, NgFor, RouterLink],
+  imports: [FontAwesomeModule, TooltipModule, ProjectCard, NgFor, RouterLink, TranslatePipe],
   templateUrl: './homepage.html',
   styleUrls: ['./homepage.css'],
 })

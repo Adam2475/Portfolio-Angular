@@ -1,0 +1,49 @@
+{
+  "HEADER": {
+    "HOME": "Home",
+    "ABOUT": "Chi sono",
+    "CONTACTS": "Contatti",
+    "SELECT_LANGUAGE": "Seleziona la lingua",
+    "TOGGLE_NAVIGATION": "Apri o chiudi il menu"
+  },
+  "HOME": {
+    "INTRO": "Sono uno sviluppatore software appassionato, originario dell'Italia",
+    "DESCRIPTION": "Realizzo siti web per ogni esigenza, dalle landing page statiche alle applicazioni web complete con database e autenticazione degli utenti.",
+    "PHOTO_ALT": "Una mia foto",
+    "LINKS_TITLE": "Collegamenti",
+    "DOWNLOAD_CV": "Scarica il CV",
+    "MY_PROJECTS": "I miei progetti",
+    "ABOUT_ME": "Chi sono",
+    "CONTACTS": "Contatti",
+    "MY_SKILLS": "Le mie competenze",
+    "FRONT_END": "Front-end",
+    "BACK_END": "Back-end",
+    "DEVOPS_TOOLS": "DevOps e strumenti"
+  },
+  "ABOUT": {
+    "EYEBROW": "Qualcosa su di me",
+    "TITLE": "Ciao, sono Adam.",
+    "INTRO": "Sono uno sviluppatore software italiano e mi piace creare soluzioni utili con il codice: da siti web curati e adattabili a diverse dimensioni di schermo fino ad applicazioni con database.",
+    "ARIA_LABEL": "Informazioni su Adam",
+    "BUILDING_TITLE": "Cosa mi piace realizzare",
+    "BUILDING_DESCRIPTION": "Lavoro su diversi livelli dello sviluppo web. Mi piace trasformare un'idea in un'interfaccia curata e collegarla ai dati e alle funzionalità che la rendono utile. I miei progetti spaziano dalle landing page statiche alle applicazioni web complete con database e autenticazione degli utenti.",
+    "LEARNING_TITLE": "Imparare facendo",
+    "LEARNING_DESCRIPTION": "Mi piace esplorare il funzionamento del software a diversi livelli. Oltre ai progetti web, ho realizzato Minishell, una shell ispirata a Bash e scritta in C. Progetti come questo mi permettono di imparare risolvendo problemi pratici e sperimentando nuove idee.",
+    "TOOLKIT": "I miei strumenti",
+    "TECHNOLOGIES": "Le tecnologie che utilizzo",
+    "FRONT_END": "Front-end",
+    "BACK_END_DATA": "Back-end e dati",
+    "SYSTEMS": "Sistemi",
+    "PROJECT_PROMPT": "Hai un progetto in mente?",
+    "CONTACT_TITLE": "Parliamone.",
+    "CONTACT_LINK": "Contattami"
+  },
+  "CONTACTS": {
+    "TITLE": "Contattami"
+  },
+  "FOOTER": {
+    "GITHUB": "GitHub",
+    "LINKEDIN": "LinkedIn",
+    "INSTAGRAM": "Instagram"
+  }
+}

@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideAnimations } from '@angular/platform-browser/animations';
+import { provideRouter } from '@angular/router';
+import { TranslateService, provideTranslateService } from '@ngx-translate/core';
 import { Header } from './header';
 
 describe('Header', () => {
@@ -7,7 +10,8 @@ describe('Header', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Header]
+      imports: [Header],
+      providers: [provideAnimations(), provideRouter([]), provideTranslateService()]
     })
     .compileComponents();
 
@@ -18,5 +22,19 @@ describe('Header', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should switch languages and update the document language', async () => {
+    const selector = fixture.nativeElement.querySelector('#language-select') as HTMLSelectElement;
+    const translate = TestBed.inject(TranslateService);
+    const initialDocumentLanguage = document.documentElement.lang;
+
+    selector.value = 'it';
+    selector.dispatchEvent(new Event('change'));
+    await fixture.whenStable();
+
+    expect(translate.currentLang()).toBe('it');
+    expect(document.documentElement.lang).toBe('it');
+    document.documentElement.lang = initialDocumentLanguage;
   });
 });

@@ -1,0 +1,49 @@
+{
+  "HEADER": {
+    "HOME": "Home",
+    "ABOUT": "About",
+    "CONTACTS": "Contacts",
+    "SELECT_LANGUAGE": "Select language",
+    "TOGGLE_NAVIGATION": "Toggle navigation"
+  },
+  "HOME": {
+    "INTRO": "I am a passionate software developer from Italy",
+    "DESCRIPTION": "I build websites for every need, from static landing pages to full-fledged web applications with database integration and user authentication.",
+    "PHOTO_ALT": "My photo",
+    "LINKS_TITLE": "Links",
+    "DOWNLOAD_CV": "Download CV",
+    "MY_PROJECTS": "My projects",
+    "ABOUT_ME": "About me",
+    "CONTACTS": "Contacts",
+    "MY_SKILLS": "My skills",
+    "FRONT_END": "Front end",
+    "BACK_END": "Back end",
+    "DEVOPS_TOOLS": "DevOps & tools"
+  },
+  "ABOUT": {
+    "EYEBROW": "A little about me",
+    "TITLE": "Hello, I'm Adam.",
+    "INTRO": "I'm a software developer from Italy who enjoys building useful things with code, from clean, responsive websites to applications backed by databases.",
+    "ARIA_LABEL": "About Adam",
+    "BUILDING_TITLE": "What I enjoy building",
+    "BUILDING_DESCRIPTION": "I work across the web development stack. I like turning an idea into a polished interface, then connecting it to the data and functionality that make it useful. My projects range from static landing pages to full web applications with database integration and user authentication.",
+    "LEARNING_TITLE": "Learning by making",
+    "LEARNING_DESCRIPTION": "I enjoy exploring how software works at different levels. Alongside web projects, I built Minishell, a Bash-inspired shell written in C. Projects like this let me learn by solving practical problems and trying ideas out for myself.",
+    "TOOLKIT": "My toolkit",
+    "TECHNOLOGIES": "Technologies I work with",
+    "FRONT_END": "Front end",
+    "BACK_END_DATA": "Back end & data",
+    "SYSTEMS": "Systems",
+    "PROJECT_PROMPT": "Have a project in mind?",
+    "CONTACT_TITLE": "Let's talk.",
+    "CONTACT_LINK": "Get in touch"
+  },
+  "CONTACTS": {
+    "TITLE": "Contact me"
+  },
+  "FOOTER": {
+    "GITHUB": "GitHub",
+    "LINKEDIN": "LinkedIn",
+    "INSTAGRAM": "Instagram"
+  }
+}

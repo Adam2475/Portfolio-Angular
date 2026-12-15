@@ -1,42 +1,36 @@
 <main class="about-page">
   <section class="about-hero" aria-labelledby="about-title">
-    <p class="eyebrow">A little about me</p>
-    <h1 id="about-title">Hello, I'm Adam.</h1>
+    <p class="eyebrow">{{ 'ABOUT.EYEBROW' | translate }}</p>
+    <h1 id="about-title">{{ 'ABOUT.TITLE' | translate }}</h1>
     <p class="intro">
-      I'm a software developer from Italy who enjoys building useful things with code,
-      from clean, responsive websites to applications backed by databases.
+      {{ 'ABOUT.INTRO' | translate }}
     </p>
   </section>
 
-  <section class="about-content" aria-label="About Adam">
+  <section class="about-content" [attr.aria-label]="'ABOUT.ARIA_LABEL' | translate">
     <article class="about-card">
       <span class="card-number" aria-hidden="true">01</span>
-      <h2>What I enjoy building</h2>
+      <h2>{{ 'ABOUT.BUILDING_TITLE' | translate }}</h2>
       <p>
-        I work across the web development stack. I like turning an idea into a polished
-        interface, then connecting it to the data and functionality that make it useful.
-        My projects range from static landing pages to full web applications with
-        database integration and user authentication.
+        {{ 'ABOUT.BUILDING_DESCRIPTION' | translate }}
       </p>
     </article>
 
     <article class="about-card">
       <span class="card-number" aria-hidden="true">02</span>
-      <h2>Learning by making</h2>
+      <h2>{{ 'ABOUT.LEARNING_TITLE' | translate }}</h2>
       <p>
-        I enjoy exploring how software works at different levels. Alongside web projects,
-        I built Minishell, a Bash-inspired shell written in C. Projects like this let me
-        learn by solving practical problems and trying ideas out for myself.
+        {{ 'ABOUT.LEARNING_DESCRIPTION' | translate }}
       </p>
     </article>
   </section>
 
   <section class="toolkit" aria-labelledby="toolkit-title">
-    <p class="eyebrow">My toolkit</p>
-    <h2 id="toolkit-title">Technologies I work with</h2>
+    <p class="eyebrow">{{ 'ABOUT.TOOLKIT' | translate }}</p>
+    <h2 id="toolkit-title">{{ 'ABOUT.TECHNOLOGIES' | translate }}</h2>
     <div class="skill-groups">
       <article class="skill-group">
-        <h3>Front end</h3>
+        <h3>{{ 'ABOUT.FRONT_END' | translate }}</h3>
         <ul>
           <li>HTML</li>
           <li>CSS</li>
@@ -46,14 +40,14 @@
         </ul>
       </article>
       <article class="skill-group">
-        <h3>Back end &amp; data</h3>
+        <h3>{{ 'ABOUT.BACK_END_DATA' | translate }}</h3>
         <ul>
           <li>PHP</li>
           <li>MySQL</li>
         </ul>
       </article>
       <article class="skill-group">
-        <h3>Systems</h3>
+        <h3>{{ 'ABOUT.SYSTEMS' | translate }}</h3>
         <ul>
           <li>C</li>
           <li>C++</li>
@@ -64,9 +58,11 @@
 
   <section class="about-contact" aria-labelledby="contact-title">
     <div>
-      <p class="eyebrow">Have a project in mind?</p>
-      <h2 id="contact-title">Let's talk.</h2>
+      <p class="eyebrow">{{ 'ABOUT.PROJECT_PROMPT' | translate }}</p>
+      <h2 id="contact-title">{{ 'ABOUT.CONTACT_TITLE' | translate }}</h2>
     </div>
-    <a class="contact-link" routerLink="/contacts">Get in touch <span aria-hidden="true">→</span></a>
+    <a class="contact-link" routerLink="/contacts">
+      {{ 'ABOUT.CONTACT_LINK' | translate }} <span aria-hidden="true">→</span>
+    </a>
   </section>
 </main>

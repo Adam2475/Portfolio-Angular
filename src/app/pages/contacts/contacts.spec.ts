@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideTranslateService } from '@ngx-translate/core';
 
 import { Contacts } from './contacts';
 
@@ -8,7 +9,8 @@ describe('Contacts', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Contacts]
+      imports: [Contacts],
+      providers: [provideTranslateService()]
     })
     .compileComponents();
 

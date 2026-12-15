@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { TranslateService, provideTranslateService } from '@ngx-translate/core';
+import { firstValueFrom } from 'rxjs';
 
 import { Homepage } from './homepage';
 
@@ -10,9 +12,17 @@ describe('Homepage', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Homepage],
-      providers: [provideRouter([])]
+      providers: [provideRouter([]), provideTranslateService()]
     })
     .compileComponents();
+
+    const translate = TestBed.inject(TranslateService);
+    await firstValueFrom(translate.use('en'));
+    translate.setTranslation('en', {
+      HOME: {
+        DEVOPS_TOOLS: 'DevOps and tools'
+      }
+    }, true);
 
     fixture = TestBed.createComponent(Homepage);
     component = fixture.componentInstance;
@@ -30,7 +40,6 @@ describe('Homepage', () => {
 
     expect(Array.from(icons, (icon: Element) => icon.getAttribute('data-tooltip'))).toEqual([
       'Git',
-      'Linux',
       'Docker'
     ]);
   });

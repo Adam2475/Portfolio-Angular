@@ -20,3 +20,9 @@ To start a local development server, run:
 ## Icons
 
 - Font Awesome
+
+## Localization
+
+- NGX Translate
+
+A lightweight library that allows you to hold different localization files as JSON and use subsitute placeholders in the actual code.
