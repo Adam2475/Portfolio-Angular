@@ -17,9 +17,27 @@
             {{ 'HOME.DESCRIPTION' | translate }}
         </p>
         <div class="social-icons">
-          <a href="#"><fa-icon class="social-icon" id="github-icon" [icon]="faGithub"></fa-icon></a>
-          <a href="#"><fa-icon class="social-icon" id="linkedin-icon" [icon]="faLinkedin"></fa-icon></a>
-          <a href="#"><fa-icon class="social-icon" id="instagram-icon" [icon]="faInstagram"></fa-icon></a>
+          <a
+            href="https://github.com/Adam2475"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub">
+            <fa-icon class="social-icon" id="github-icon" [icon]="faGithub"></fa-icon>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/adam-passaretti/"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="'FOOTER.LINKEDIN' | translate">
+            <fa-icon class="social-icon" id="linkedin-icon" [icon]="faLinkedin"></fa-icon>
+          </a>
+          <a
+            href="https://www.instagram.com/adam_24_dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="'FOOTER.INSTAGRAM' | translate">
+            <fa-icon class="social-icon" id="instagram-icon" [icon]="faInstagram"></fa-icon>
+          </a>
         </div>
     </div>
     <div class="col-xs-12 col-sm-6 col-md-6 right d-flex justify-content-center align-items-center" id="image-section">
