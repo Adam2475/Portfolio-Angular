@@ -7,6 +7,7 @@
     --secondary-color: #6fffe9;
     --tertiary-color: aliceblue;
     --background-2: #0b132b;
+    --footer-background: #212529;
     --text-color: aliceblue;
     --clear-emerald: #50C878;
     --clear-emerald-2: #02c39a;
@@ -21,6 +22,14 @@
     --js-color: #f0db4f;
     --mysql-color: #00758f;
     --angular-color: #dd0031;
+}
+
+html {
+  background-color: var(--background-2);
+}
+
+html.at-page-bottom {
+    background-color: var(--footer-background);
 }
 
 body {
