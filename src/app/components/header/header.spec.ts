@@ -24,6 +24,14 @@ describe('Header', () => {
     expect(component).toBeTruthy();
   });
 
+  it('should place the language selector after the navigation links', () => {
+    const menu = fixture.nativeElement.querySelector('#navbarSupportedContent') as HTMLElement;
+    const navigationLinks = menu.querySelector('.navbar-nav');
+    const languageSelector = menu.querySelector('.language-selector');
+
+    expect(navigationLinks?.nextElementSibling).toBe(languageSelector);
+  });
+
   it('should switch languages and update the document language', async () => {
     const selector = fixture.nativeElement.querySelector('#language-select') as HTMLSelectElement;
     const translate = TestBed.inject(TranslateService);
