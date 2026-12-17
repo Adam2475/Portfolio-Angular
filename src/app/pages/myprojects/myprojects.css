@@ -1,0 +1,10 @@
+.my-projects-page {
+  padding: 2rem;
+  text-align: center;
+}
+
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

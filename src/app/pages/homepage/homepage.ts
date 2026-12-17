@@ -15,9 +15,6 @@ import { faBriefcase } from '@fortawesome/free-solid-svg-icons';
 import { faAngular } from '@fortawesome/free-brands-svg-icons';
 import { faUser } from '@fortawesome/free-solid-svg-icons';
 // import { faMySql } from '@fortawesome/free-solid-svg-icons';
-import { Project } from '../../models/project/project.model';
-import { ProjectCard } from '../../components/project-card/project-card';
-import { NgFor } from '@angular/common';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import { faAddressBook } from '@fortawesome/free-solid-svg-icons';
 import { RouterLink } from '@angular/router';
@@ -25,7 +22,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-homepage',
-  imports: [FontAwesomeModule, TooltipModule, ProjectCard, NgFor, RouterLink, TranslatePipe],
+  imports: [FontAwesomeModule, TooltipModule, RouterLink, TranslatePipe],
   templateUrl: './homepage.html',
   styleUrls: ['./homepage.css'],
 })
@@ -49,14 +46,4 @@ export class Homepage
   faEnvelope = faEnvelope;
   faUser = faUser;
   // faMySql = faMySql;
-
-  projects: Project[] = [
-    { 
-      id:1, 
-      title:'Minishell', 
-      description:'A replica of the bash shell written in C.', 
-      imageUrl:'./minishell.png', 
-      link:'https://adam2475.github.io/Minishell-v86-Deploy/' 
-    }
-  ];
 }

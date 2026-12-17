@@ -2,6 +2,7 @@
   "HEADER": {
     "HOME": "Home",
     "ABOUT": "About",
+    "SERVICES": "Services",
     "CONTACTS": "Contacts",
     "SELECT_LANGUAGE": "Select language",
     "TOGGLE_NAVIGATION": "Toggle navigation"
@@ -39,7 +40,20 @@
     "CONTACT_LINK": "Get in touch"
   },
   "CONTACTS": {
-    "TITLE": "Contact me"
+    "EYEBROW": "Get in touch",
+    "TITLE": "Contact me",
+    "INTRO": "You can find me on these platforms. Reach out if you have a project or want to connect."
+  },
+  "SERVICES": {
+    "EYEBROW": "What I can help with",
+    "TITLE": "Services",
+    "INTRO": "I build digital solutions ranging from responsive websites to full web applications.",
+    "WEBSITES_TITLE": "Website development",
+    "WEBSITES_DESCRIPTION": "Responsive websites and landing pages designed around your goals and audience.",
+    "APPLICATIONS_TITLE": "Web applications",
+    "APPLICATIONS_DESCRIPTION": "Interactive web applications built to make your workflows and ideas useful online.",
+    "BACKEND_TITLE": "Backend and data",
+    "BACKEND_DESCRIPTION": "Database integration and user authentication to support the features your application needs."
   },
   "FOOTER": {
     "GITHUB": "GitHub",

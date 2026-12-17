@@ -1,1 +1,35 @@
-<h1>{{ 'CONTACTS.TITLE' | translate }}</h1>
+<main class="contacts-page" aria-labelledby="contact-title">
+  <p class="eyebrow">{{ 'CONTACTS.EYEBROW' | translate }}</p>
+  <h1 id="contact-title">{{ 'CONTACTS.TITLE' | translate }}</h1>
+  <p class="contact-intro">{{ 'CONTACTS.INTRO' | translate }}</p>
+
+  <div class="contact-links">
+    <a
+      class="contact-card"
+      href="https://github.com/Adam2475"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="'FOOTER.GITHUB' | translate">
+      <fa-icon [icon]="faGithub" aria-hidden="true"></fa-icon>
+      <span>{{ 'FOOTER.GITHUB' | translate }}</span>
+    </a>
+    <a
+      class="contact-card"
+      href="https://www.linkedin.com/in/adam-passaretti/"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="'FOOTER.LINKEDIN' | translate">
+      <fa-icon [icon]="faLinkedin" aria-hidden="true"></fa-icon>
+      <span>{{ 'FOOTER.LINKEDIN' | translate }}</span>
+    </a>
+    <a
+      class="contact-card"
+      href="https://www.instagram.com/adam_24_dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="'FOOTER.INSTAGRAM' | translate">
+      <fa-icon [icon]="faInstagram" aria-hidden="true"></fa-icon>
+      <span>{{ 'FOOTER.INSTAGRAM' | translate }}</span>
+    </a>
+  </div>
+</main>

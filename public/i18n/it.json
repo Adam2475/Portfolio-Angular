@@ -2,6 +2,7 @@
   "HEADER": {
     "HOME": "Home",
     "ABOUT": "Chi sono",
+    "SERVICES": "Servizi",
     "CONTACTS": "Contatti",
     "SELECT_LANGUAGE": "Seleziona la lingua",
     "TOGGLE_NAVIGATION": "Apri o chiudi il menu"
@@ -39,7 +40,20 @@
     "CONTACT_LINK": "Contattami"
   },
   "CONTACTS": {
-    "TITLE": "Contattami"
+    "EYEBROW": "Mettiti in contatto",
+    "TITLE": "Contattami",
+    "INTRO": "Mi trovi su queste piattaforme. Scrivimi se hai un progetto o vuoi entrare in contatto."
+  },
+  "SERVICES": {
+    "EYEBROW": "Come posso aiutarti",
+    "TITLE": "Servizi",
+    "INTRO": "Realizzo soluzioni digitali, dai siti web responsive alle applicazioni web complete.",
+    "WEBSITES_TITLE": "Sviluppo siti web",
+    "WEBSITES_DESCRIPTION": "Siti web responsive e landing page pensati per i tuoi obiettivi e il tuo pubblico.",
+    "APPLICATIONS_TITLE": "Applicazioni web",
+    "APPLICATIONS_DESCRIPTION": "Applicazioni web interattive per portare online idee e flussi di lavoro.",
+    "BACKEND_TITLE": "Backend e dati",
+    "BACKEND_DESCRIPTION": "Integrazione di database e autenticazione degli utenti per supportare le funzionalità della tua applicazione."
   },
   "FOOTER": {
     "GITHUB": "GitHub",

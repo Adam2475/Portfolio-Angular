@@ -20,6 +20,7 @@ describe('Homepage', () => {
     await firstValueFrom(translate.use('en'));
     translate.setTranslation('en', {
       HOME: {
+        MY_SKILLS: 'My Skills',
         DEVOPS_TOOLS: 'DevOps and tools'
       }
     }, true);
@@ -42,5 +43,40 @@ describe('Homepage', () => {
       'Git',
       'Docker'
     ]);
+  });
+
+  it('should group the skills icons into their categories', () => {
+    const categories = Array.from(
+      fixture.nativeElement.querySelectorAll('.skills-section .skill-category')
+    ) as HTMLElement[];
+
+    expect(categories).toHaveLength(3);
+    expect(categories.map(category => category.querySelectorAll('ul > li').length)).toEqual([
+      5,
+      4,
+      2
+    ]);
+  });
+
+  it('should link the projects, about, and contacts cards to their destinations', () => {
+    const links = Array.from(
+      fixture.nativeElement.querySelectorAll('#links-section a')
+    ) as HTMLAnchorElement[];
+
+    expect(links.map(link => link.getAttribute('href'))).toEqual([
+      '/myprojects',
+      '/about',
+      '/contacts'
+    ]);
+  });
+
+  it('should separate the skills section and style its title', () => {
+    const divider = fixture.nativeElement.querySelector('.skills-divider');
+    const title = fixture.nativeElement.querySelector('.skills-title');
+
+    expect(divider?.nextElementSibling?.classList.contains('skills-section')).toBe(true);
+    expect(divider?.classList.contains('w-25')).toBe(true);
+    expect(title?.classList.contains('font-monospace')).toBe(true);
+    expect(title?.textContent?.trim()).toBe('My Skills:');
   });
 });

@@ -1,0 +1,52 @@
+.services-page {
+  width: min(100% - 2rem, 68rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 6rem) 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--secondary-color);
+  font-family: monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.services-page h1 {
+  margin: 0;
+  color: var(--tertiary-color);
+  font-size: clamp(2.5rem, 7vw, 4.75rem);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+
+.services-intro {
+  max-width: 42rem;
+  margin: 1.5rem 0 2.5rem;
+  color: var(--text-color);
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  line-height: 1.8;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+}
+
+.service-card {
+  padding: 1.5rem;
+}
+
+.service-card h2 {
+  margin: 0 0 0.75rem;
+  color: var(--tertiary-color);
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+}
+
+.service-card p {
+  margin: 0;
+  color: var(--text-color);
+  line-height: 1.8;
+}

@@ -10,8 +10,8 @@
 
 .skills-section {
     text-align: center;
-    margin-top: 2em;
-    margin-bottom: 1.5em;
+    width: calc(100% - 1.5rem);
+    margin: 0 0.75rem 1.5em;
     font-size: 2em;
 }
 
@@ -30,12 +30,8 @@
     justify-content: center;
 }
 
-.skills-section {
-    margin-top: 0 !important;
-}
-
 .skills-section h1 {
-    margin-bottom: 1em;
+    margin-bottom: 1.5em;
 }
 
 .social-icon {
@@ -113,6 +109,8 @@
     text-align: center;
     justify-content: center;
     margin: 0 1em;
+    color: inherit;
+    text-decoration: none;
 }
 
 .rectangle-wrapper p {
@@ -279,19 +277,6 @@ fa-icon:focus,
     transform: scale(1.3);
 }
 
-#github-icon:hover {
-    color: var(--github-color);
-}
-
-
-#linkedin-icon:hover {
-    color: var(--linkedin-color);
-}
-
-#instagram-icon:hover {
-    color: transparent;
-}
-
 #css-icon {
     margin-left: -2px;
     margin-right: -2px;
@@ -308,6 +293,19 @@ fa-icon:focus,
 
 #ts-icon {
     margin-left: 3px;
+}
+
+#github-icon:hover {
+    color: var(--github-color);
+}
+
+
+#linkedin-icon:hover {
+    color: var(--linkedin-color);
+}
+
+#instagram-icon:hover {
+    color: transparent;
 }
 
 /* #home {

@@ -41,6 +41,23 @@ body {
     flex-direction: column;
 }
 
+.about-card,
+.skill-group,
+.skill-category,
+.contact-card,
+.service-card {
+    border: 1px solid rgb(111 255 233 / 18%);
+    border-radius: 0.75rem;
+    background: rgb(15 23 42 / 72%);
+}
+
+.skill-group h3,
+.skill-category h3 {
+    margin: 0 0 1rem;
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+}
+
 /* Instagram gradient icon */
 #instagram-icon:hover svg path {
     fill: url(#instagram-gradient) !important;

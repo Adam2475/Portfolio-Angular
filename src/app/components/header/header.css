@@ -104,6 +104,11 @@
     border-color: var(--tertiary-color);
 }
 
+.language-selector select option {
+    color: var(--tertiary-color);
+    background-color: var(--background-2);
+}
+
 @media (max-width: 767.98px) {
     #navbarSupportedContent .language-selector {
         margin: 0.5rem 1rem;

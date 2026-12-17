@@ -53,24 +53,26 @@
                     <fa-icon [icon]="faGraduationCap"></fa-icon>
                 </div>
             </div>   
-            <div class="rectangle-wrapper">
+            <a
+                class="rectangle-wrapper"
+                routerLink="/myprojects">
                 <p>{{ 'HOME.MY_PROJECTS' | translate }}</p>
                 <div class="rectangle">
                     <fa-icon [icon]="faBriefcase"></fa-icon>
                 </div>
-            </div>   
-            <a class="rectangle-wrapper" routerLink="/about" style="color: inherit; text-decoration: none">
+            </a>
+            <a class="rectangle-wrapper" routerLink="/about">
                 <p>{{ 'HOME.ABOUT_ME' | translate }}</p>
                 <div class="rectangle">
                     <fa-icon [icon]="faUser"></fa-icon>
                 </div>
             </a>
-            <div class="rectangle-wrapper">
+            <a class="rectangle-wrapper" routerLink="/contacts">
                 <p>{{ 'HOME.CONTACTS' | translate }}</p>
                 <div class="rectangle">
                     <fa-icon [icon]="faEnvelope"></fa-icon>
                 </div>
-            </div>
+            </a>
             <!-- <div class="rectangle-wrapper">
                 <p>ciao</p>
                 <div class="rectangle">
@@ -81,10 +83,13 @@
     </div>
 </div>
 
+<hr class="skills-divider w-25 mx-auto my-4" aria-hidden="true">
+
 <div class="row skills-section">
-    <h1>{{ 'HOME.MY_SKILLS' | translate }}</h1>
-    <h3>- {{ 'HOME.FRONT_END' | translate }}:</h3>
-    <ul class="d-flex flex-row justify-center">
+    <h1 class="skills-title font-monospace w-100">{{ 'HOME.MY_SKILLS' | translate }}:</h1>
+    <div class="skill-category w-100 p-4 mb-4">
+        <h3>- {{ 'HOME.FRONT_END' | translate }}:</h3>
+        <ul class="list-unstyled d-flex flex-row justify-center flex-wrap mb-0">
         <li>
             <fa-icon class="skill-icon" id="html-icon" [icon]="faHtml5" data-tooltip="HTML5"></fa-icon>
         </li>
@@ -105,9 +110,11 @@
         <li id="angular-icon">
             <fa-icon class="skill-icon" id="angular-icon" [icon]="faAngular" data-tooltip="Angular"></fa-icon>
         </li>
-    </ul>
-    <h3>- {{ 'HOME.BACK_END' | translate }}:</h3>
-    <ul class="d-flex flex-row justify-center">
+        </ul>
+    </div>
+    <div class="skill-category w-100 p-4 mb-4">
+        <h3>- {{ 'HOME.BACK_END' | translate }}:</h3>
+        <ul class="list-unstyled d-flex flex-row justify-center flex-wrap mb-0">
         <li>
             <span class="icon-wrapper skill-icon" id="c-icon" data-tooltip="C" tabindex="0" role="img" aria-label="C logo">
                 <svg class="fa-custom" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -136,9 +143,11 @@
                 </svg>
             </span>
         </li>
-    </ul>
-    <h3>- {{ 'HOME.DEVOPS_TOOLS' | translate }}:</h3>
-    <ul class="d-flex flex-row justify-center" [attr.aria-label]="'HOME.DEVOPS_TOOLS' | translate">
+        </ul>
+    </div>
+    <div class="skill-category w-100 p-4 mb-4">
+        <h3>- {{ 'HOME.DEVOPS_TOOLS' | translate }}:</h3>
+        <ul class="list-unstyled d-flex flex-row justify-center flex-wrap mb-0" [attr.aria-label]="'HOME.DEVOPS_TOOLS' | translate">
         <li>
             <fa-icon class="skill-icon" [icon]="faGitAlt" data-tooltip="Git" tabindex="0" role="img" aria-label="Git"></fa-icon>
         </li>
@@ -148,7 +157,8 @@
         <li>
             <fa-icon class="skill-icon" [icon]="faDocker" data-tooltip="Docker" tabindex="0" role="img" aria-label="Docker"></fa-icon>
         </li>
-    </ul>
+        </ul>
+    </div>
 </div>
 
 <!-- <div class="row projects-section col-xs-12 col-sm-6 col-md-6">

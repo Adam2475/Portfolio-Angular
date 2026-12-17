@@ -22,4 +22,16 @@ describe('Contacts', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should render links to the social profiles', () => {
+    const links = Array.from(
+      fixture.nativeElement.querySelectorAll('.contact-links a')
+    ) as HTMLAnchorElement[];
+
+    expect(links.map(link => link.getAttribute('href'))).toEqual([
+      'https://github.com/Adam2475',
+      'https://www.linkedin.com/in/adam-passaretti/',
+      'https://www.instagram.com/adam_24_dev/'
+    ]);
+  });
 });

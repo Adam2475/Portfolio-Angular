@@ -1,0 +1,20 @@
+<main class="services-page" aria-labelledby="services-title">
+  <p class="eyebrow">{{ 'SERVICES.EYEBROW' | translate }}</p>
+  <h1 id="services-title">{{ 'SERVICES.TITLE' | translate }}</h1>
+  <p class="services-intro">{{ 'SERVICES.INTRO' | translate }}</p>
+
+  <section class="services-grid" [attr.aria-label]="'SERVICES.TITLE' | translate">
+    <article class="service-card">
+      <h2>{{ 'SERVICES.WEBSITES_TITLE' | translate }}</h2>
+      <p>{{ 'SERVICES.WEBSITES_DESCRIPTION' | translate }}</p>
+    </article>
+    <article class="service-card">
+      <h2>{{ 'SERVICES.APPLICATIONS_TITLE' | translate }}</h2>
+      <p>{{ 'SERVICES.APPLICATIONS_DESCRIPTION' | translate }}</p>
+    </article>
+    <article class="service-card">
+      <h2>{{ 'SERVICES.BACKEND_TITLE' | translate }}</h2>
+      <p>{{ 'SERVICES.BACKEND_DESCRIPTION' | translate }}</p>
+    </article>
+  </section>
+</main>

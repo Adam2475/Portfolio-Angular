@@ -1,8 +1,12 @@
+import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideAnimations } from '@angular/platform-browser/animations';
-import { provideRouter } from '@angular/router';
+import { Router, provideRouter } from '@angular/router';
 import { TranslateService, provideTranslateService } from '@ngx-translate/core';
 import { Header } from './header';
+
+@Component({ template: '' })
+class NavigationTestPage {}
 
 describe('Header', () => {
   let component: Header;
@@ -11,7 +15,11 @@ describe('Header', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Header],
-      providers: [provideAnimations(), provideRouter([]), provideTranslateService()]
+      providers: [
+        provideAnimations(),
+        provideRouter([{ path: 'about', component: NavigationTestPage }]),
+        provideTranslateService()
+      ]
     })
     .compileComponents();
 
@@ -22,6 +30,26 @@ describe('Header', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should link the brand to the homepage', () => {
+    const brandLink = fixture.nativeElement.querySelector('.navbar-brand') as HTMLAnchorElement;
+
+    expect(brandLink.getAttribute('href')).toBe('/');
+  });
+
+  it('should link to the services page', () => {
+    const servicesLink = fixture.nativeElement.querySelector('a[routerLink="/services"]') as HTMLAnchorElement;
+
+    expect(servicesLink.getAttribute('href')).toBe('/services');
+  });
+
+  it('should collapse the menu after navigation', async () => {
+    component.isCollapsed = false;
+
+    await TestBed.inject(Router).navigateByUrl('/about');
+
+    expect(component.isCollapsed).toBe(true);
   });
 
   it('should place the language selector after the navigation links', () => {
