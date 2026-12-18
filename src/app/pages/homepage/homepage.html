@@ -44,15 +44,21 @@
         <img class="right-image" src="portfolio.png" [alt]="'HOME.PHOTO_ALT' | translate" width="300" />
     </div>
 
+    <div class="links-divider w-100 d-flex justify-content-center my-4" aria-hidden="true">
+        <hr class="w-25 m-0">
+    </div>
+
     <div class="section-wrapper d-flex flex-column text-center">
-        <h1 id="links-title">{{ 'HOME.LINKS_TITLE' | translate }}</h1>
+        <h1 id="links-title" class="section-title font-monospace w-100">
+            {{ 'HOME.LINKS_TITLE' | translate }}:
+        </h1>
         <div id="links-section" class="m-20 mt-20">
-            <div class="rectangle-wrapper">
+            <a class="rectangle-wrapper" href="/cv_42.pdf" download="cv_42.pdf">
                 <p>{{ 'HOME.DOWNLOAD_CV' | translate }}</p>
                 <div class="rectangle">
                     <fa-icon [icon]="faGraduationCap"></fa-icon>
                 </div>
-            </div>   
+            </a>
             <a
                 class="rectangle-wrapper"
                 routerLink="/myprojects">
@@ -83,10 +89,14 @@
     </div>
 </div>
 
-<hr class="skills-divider w-25 mx-auto my-4" aria-hidden="true">
+<div class="skills-divider w-100 d-flex justify-content-center my-4" aria-hidden="true">
+    <hr class="w-25 m-0">
+</div>
 
 <div class="row skills-section">
-    <h1 class="skills-title font-monospace w-100">{{ 'HOME.MY_SKILLS' | translate }}:</h1>
+    <h1 class="skills-title section-title font-monospace w-100">
+        {{ 'HOME.MY_SKILLS' | translate }}:
+    </h1>
     <div class="skill-category w-100 p-4 mb-4">
         <h3>- {{ 'HOME.FRONT_END' | translate }}:</h3>
         <ul class="list-unstyled d-flex flex-row justify-center flex-wrap mb-0">

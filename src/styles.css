@@ -58,6 +58,10 @@ body {
     font-size: 1.1rem;
 }
 
+.section-title {
+    font-size: clamp(calc(1.375rem + 2px), calc(1.375rem + 1.5vw + 2px), calc(2.5rem + 2px));
+}
+
 /* Instagram gradient icon */
 #instagram-icon:hover svg path {
     fill: url(#instagram-gradient) !important;

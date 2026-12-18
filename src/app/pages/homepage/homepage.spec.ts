@@ -20,6 +20,7 @@ describe('Homepage', () => {
     await firstValueFrom(translate.use('en'));
     translate.setTranslation('en', {
       HOME: {
+        LINKS_TITLE: 'Links',
         MY_SKILLS: 'My Skills',
         DEVOPS_TOOLS: 'DevOps and tools'
       }
@@ -64,19 +65,29 @@ describe('Homepage', () => {
     ) as HTMLAnchorElement[];
 
     expect(links.map(link => link.getAttribute('href'))).toEqual([
+      '/cv_42.pdf',
       '/myprojects',
       '/about',
       '/contacts'
     ]);
+    expect(links[0].getAttribute('download')).toBe('cv_42.pdf');
   });
 
   it('should separate the skills section and style its title', () => {
     const divider = fixture.nativeElement.querySelector('.skills-divider');
+    const linksDivider = fixture.nativeElement.querySelector('.links-divider');
     const title = fixture.nativeElement.querySelector('.skills-title');
+    const linksTitle = fixture.nativeElement.querySelector('#links-title');
 
+    expect(linksDivider?.nextElementSibling?.classList.contains('section-wrapper')).toBe(true);
+    expect(linksDivider?.querySelector('hr.w-25')).toBeTruthy();
     expect(divider?.nextElementSibling?.classList.contains('skills-section')).toBe(true);
-    expect(divider?.classList.contains('w-25')).toBe(true);
+    expect(divider?.querySelector('hr.w-25')).toBeTruthy();
+    expect(linksDivider?.classList.contains('my-4')).toBe(divider?.classList.contains('my-4'));
     expect(title?.classList.contains('font-monospace')).toBe(true);
     expect(title?.textContent?.trim()).toBe('My Skills:');
+    expect(linksTitle?.classList.contains('section-title')).toBe(true);
+    expect(linksTitle?.classList.contains('font-monospace')).toBe(true);
+    expect(linksTitle?.textContent?.trim()).toBe('Links:');
   });
 });
